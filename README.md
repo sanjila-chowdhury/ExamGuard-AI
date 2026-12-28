@@ -63,8 +63,7 @@ Python, PyTorch, Ultralytics YOLOv8, OpenCV and Streamlit
 
 **Team repository:** https://github.com/Noon131/ExamGuard-AI
 
-<!--
 ## My Contribution
+I was responsible for the **dataset, exploratory data analysis (EDA) and preprocessing**.
 
-Write your own work here, then remove the comment marks.
--->
+

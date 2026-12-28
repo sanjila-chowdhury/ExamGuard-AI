@@ -53,8 +53,9 @@ Python, PyTorch, Ultralytics YOLOv8, OpenCV and Streamlit
 
 ## Team
 
-- Mubas Sera Noon
+
 - Sanjila Shahan Chowdhury
+- Mubas Sera Noon
 - Md. Shawon Ahmed
 - Ahsanur Rahman Nakib
 - Mst. Tabassum Binte Zia Prova
